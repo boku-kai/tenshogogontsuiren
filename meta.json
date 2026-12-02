@@ -1,0 +1,66 @@
+{
+ "id": "w257",
+ "repo": "tenshogogontsuiren",
+ "repository": "https://github.com/boku-kai/tenshogogontsuiren",
+ "title": "篆書五言対聯",
+ "writer": "趙之謙",
+ "script": "篆書",
+ "era": "清",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E8%B6%99%E4%B9%8B%E8%AC%99_%E7%AF%86%E6%9B%B8%E4%BA%94%E8%A8%80_%E5%B0%8D%E8%81%AF-Couplet_MET_DT4688.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/%E6%B8%85_%E8%B6%99%E4%B9%8B%E8%AC%99_%E7%AF%86%E6%9B%B8%E4%BA%94%E8%A8%80_%E5%B0%8D%E8%81%AF-Couplet_MET_DT4688.jpg",
+   "width": 2978,
+   "height": 3722,
+   "license": "CC0",
+   "artist": "Zhao Zhiqian",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "China; Hanging scrolls; Calligraphy",
+   "date": "dated 1867"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w257",
+   "title": "篆書五言対聯 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85_%E8%B6%99%E4%B9%8B%E8%AC%99_%E7%AF%86%E6%9B%B8%E4%BA%94%E8%A8%80_%E5%B0%8D%E8%81%AF-Couplet_MET_DT4688.jpg",
+   "credit": "Wikimedia Commons 「清 趙之謙 篆書五言 對聯-Couplet MET DT4688.jpg」 Zhao Zhiqian / CC0",
+   "frames": [
+    {
+     "file": "books/cm-w257/images/001.jpg",
+     "thumb": "books/cm-w257/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2978,
+     "height": 3722,
+     "rect": [
+      1690,
+      670,
+      580,
+      2510
+     ]
+    },
+    {
+     "file": "books/cm-w257/images/001.jpg",
+     "thumb": "books/cm-w257/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 2978,
+     "height": 3722,
+     "rect": [
+      700,
+      700,
+      540,
+      2520
+     ]
+    }
+   ]
+  }
+ ]
+}
